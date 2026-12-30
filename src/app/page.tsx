@@ -142,8 +142,8 @@ export default function Home() {
                 <div className="lab">계절근로자 통합 관리</div>
               </div>
               <div className="stat stat-wide">
-                <div className="num">공구</div>
-                <div className="lab">소상공인 공동구매 유통 마켓</div>
+                <div className="num">공구마켓 프로그램</div>
+                <div className="lab">소상공인 공동구매 유통·영업</div>
               </div>
             </div>
           </div>
