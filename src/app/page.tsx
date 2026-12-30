@@ -331,16 +331,16 @@ export default function Home() {
                 <li>선결제·배송 없이 매장에서 직접 수령</li>
               </ul>
               <div className="pcard-links">
+                <a href="/ggmall" className="pcard-link">
+                  자세히 보기 →
+                </a>
                 <a
                   href="https://ggmall.insroad.co.kr"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pcard-link"
+                  className="pcard-link pcard-link-sub"
                 >
-                  바로 써보기 →
-                </a>
-                <a href="#contact" className="pcard-link pcard-link-sub">
-                  도입 문의하기
+                  바로 써보기
                 </a>
               </div>
             </div>
@@ -369,16 +369,16 @@ export default function Home() {
                 <li>매출 관리 (피팅·판매 집계)</li>
               </ul>
               <div className="pcard-links">
+                <a href="/fitting" className="pcard-link">
+                  자세히 보기 →
+                </a>
                 <a
                   href="https://fitting.lording.co.kr"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="pcard-link"
+                  className="pcard-link pcard-link-sub"
                 >
-                  바로 써보기 →
-                </a>
-                <a href="#contact" className="pcard-link pcard-link-sub">
-                  도입 문의하기
+                  바로 써보기
                 </a>
               </div>
             </div>
