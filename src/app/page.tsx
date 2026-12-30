@@ -117,11 +117,12 @@ export default function Home() {
               <p className="body-txt">
                 주식회사 인스로드(InsRoad)는 HR 솔루션, AI 기반 콘텐츠
                 제작 서비스, 다국어 실시간 번역 채팅, 외국인 계절근로자
-                관리 프로그램, 그리고 매장용 소비자 공동구매 프로그램까지
-                개발하는 소프트웨어 기업입니다. 우리는 사람이 해야 할
-                판단에 집중할 수 있도록, 반복적이고 소모적인 업무를
-                기술로 대체합니다. 작지만 빠르게 움직이는 팀으로 실제
-                현장의 문제에서 출발한 제품을 만듭니다.
+                관리 프로그램, 매장용 소비자 공동구매 프로그램, 그리고
+                골프피팅샵 관리 프로그램까지 개발하는 소프트웨어
+                기업입니다. 우리는 사람이 해야 할 판단에 집중할 수
+                있도록, 반복적이고 소모적인 업무를 기술로 대체합니다.
+                작지만 빠르게 움직이는 팀으로 실제 현장의 문제에서
+                출발한 제품을 만듭니다.
               </p>
             </div>
             <div className="stats">
@@ -144,6 +145,10 @@ export default function Home() {
               <div className="stat stat-wide">
                 <div className="num">공구마켓 프로그램</div>
                 <div className="lab">매장용 소비자 공동구매 모객 프로그램</div>
+              </div>
+              <div className="stat stat-wide">
+                <div className="num">골프피팅샵 관리 프로그램</div>
+                <div className="lab">고객 피팅 기록·예약·매출 통합 운영</div>
               </div>
             </div>
           </div>
@@ -339,6 +344,44 @@ export default function Home() {
                 </a>
               </div>
             </div>
+            <div className="pcard reveal">
+              <span className="badge">파일럿 운영 중</span>
+              <div className="pico">
+                <svg viewBox="0 0 24 24" fill="none" strokeWidth="1.6">
+                  <path d="M4 22h16" />
+                  <path d="M8 22V3" />
+                  <path d="M8 3L20 6L8 10" />
+                </svg>
+              </div>
+              <h3>골프피팅샵 관리 프로그램</h3>
+              <div className="ptag">Fitting Shop Manager · 피팅샵 운영 통합 관리</div>
+              <p>
+                고객 피팅 기록부터 예약, 매출까지 골프피팅샵이 필요한
+                운영 업무를 하나로 묶은 매장용 관리 프로그램. 손으로
+                적던 고객·세션 노트를 디지털로 정리하고 재방문을 놓치지
+                않습니다. 현재 파일럿으로 운영 중이며 추후 유료 전환이
+                예정되어 있습니다.
+              </p>
+              <ul>
+                <li>고객 관리 (피팅 이력·연락처·방문 기록)</li>
+                <li>피팅 세션 기록 (측정값·결과 노트)</li>
+                <li>예약 관리 (스케줄·확정·알림)</li>
+                <li>매출 관리 (피팅·판매 집계)</li>
+              </ul>
+              <div className="pcard-links">
+                <a
+                  href="https://fitting.lording.co.kr"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="pcard-link"
+                >
+                  바로 써보기 →
+                </a>
+                <a href="#contact" className="pcard-link pcard-link-sub">
+                  도입 문의하기
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -438,7 +481,7 @@ export default function Home() {
                 <img src="/insroadlogo.png" alt="INSROAD" />
               </div>
               <p className="foot-desc">
-                HR 솔루션, AI 콘텐츠 제작 서비스, 실시간 번역 채팅, 계절근로자 관리, 매장 소비자 공동구매 프로그램을 개발하는 소프트웨어 기업.
+                HR 솔루션, AI 콘텐츠 제작 서비스, 실시간 번역 채팅, 계절근로자 관리, 매장 소비자 공동구매 프로그램, 골프피팅샵 관리 프로그램을 개발하는 소프트웨어 기업.
               </p>
             </div>
             <div className="foot-legal">
