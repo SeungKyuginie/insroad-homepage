@@ -143,7 +143,7 @@ export default function Home() {
               </div>
               <div className="stat stat-wide">
                 <div className="num">공구마켓 프로그램</div>
-                <div className="lab">매장용 소비자 공동구매 프로그램</div>
+                <div className="lab">매장용 소비자 공동구매 모객 프로그램</div>
               </div>
             </div>
           </div>
@@ -311,18 +311,19 @@ export default function Home() {
                 </svg>
               </div>
               <h3>공구마켓</h3>
-              <div className="ptag">GGMALL · 매장용 소비자 공동구매 프로그램</div>
+              <div className="ptag">GGMALL · 매장용 소비자 공동구매 모객 프로그램</div>
               <p>
-                마트·소매점이 설치해 매장 손님이 공동구매로 더 저렴하게 살
-                수 있도록 해주는 매장용 프로그램입니다. 매장은 공구 상품을
-                등록하고, 소비자는 참여만 하면 끝. 현재 파일럿으로 운영 중
-                이며 추후 유료 전환이 예정되어 있습니다.
+                마트·소매점이 소비자에게 공동구매 기회를 열어주는 매장용
+                프로그램. 매장이 공구 상품을 등록하고 소비자가 플랫폼에서
+                참여 신청만 하면 끝 — 선결제도, 플랫폼 배송도 없습니다.
+                결제와 수령은 매장에서 직접. 현재 파일럿으로 운영 중이며
+                추후 유료 전환이 예정되어 있습니다.
               </p>
               <ul>
                 <li>매장 공구 상품 등록·마감 관리</li>
-                <li>소비자 참여자 집계·현황</li>
-                <li>결제 통합 처리</li>
-                <li>배송·매장 수령 관리</li>
+                <li>소비자 참여 신청 접수</li>
+                <li>참여자 수·목표 달성 현황 집계</li>
+                <li>선결제·배송 없이 매장에서 직접 수령</li>
               </ul>
               <div className="pcard-links">
                 <a
