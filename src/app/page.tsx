@@ -117,7 +117,7 @@ export default function Home() {
               <p className="body-txt">
                 주식회사 인스로드(InsRoad)는 HR 솔루션, AI 기반 콘텐츠
                 제작 서비스, 다국어 실시간 번역 채팅, 외국인 계절근로자
-                관리 프로그램, 그리고 소상공인 공동구매 유통 마켓까지
+                관리 프로그램, 그리고 매장용 소비자 공동구매 프로그램까지
                 개발하는 소프트웨어 기업입니다. 우리는 사람이 해야 할
                 판단에 집중할 수 있도록, 반복적이고 소모적인 업무를
                 기술로 대체합니다. 작지만 빠르게 움직이는 팀으로 실제
@@ -143,7 +143,7 @@ export default function Home() {
               </div>
               <div className="stat stat-wide">
                 <div className="num">공구마켓 프로그램</div>
-                <div className="lab">소상공인 공동구매 유통·영업</div>
+                <div className="lab">매장용 소비자 공동구매 프로그램</div>
               </div>
             </div>
           </div>
@@ -311,18 +311,18 @@ export default function Home() {
                 </svg>
               </div>
               <h3>공구마켓</h3>
-              <div className="ptag">GGMALL · 소상공인 공동구매 유통 마켓</div>
+              <div className="ptag">GGMALL · 매장용 소비자 공동구매 프로그램</div>
               <p>
-                소상공인·일반 사장님이 원하는 상품을 공동구매로 더 좋은
-                조건에 사입할 수 있는 유통·영업 플랫폼. 공구 등록부터 참여자
-                집계, 결제, 배송까지 한곳에서 운영합니다. 현재 파일럿으로
-                운영 중이며 추후 유료 전환이 예정되어 있습니다.
+                마트·소매점이 설치해 매장 손님이 공동구매로 더 저렴하게 살
+                수 있도록 해주는 매장용 프로그램입니다. 매장은 공구 상품을
+                등록하고, 소비자는 참여만 하면 끝. 현재 파일럿으로 운영 중
+                이며 추후 유료 전환이 예정되어 있습니다.
               </p>
               <ul>
-                <li>공구 등록·마감 관리</li>
-                <li>참여자 집계·현황</li>
+                <li>매장 공구 상품 등록·마감 관리</li>
+                <li>소비자 참여자 집계·현황</li>
                 <li>결제 통합 처리</li>
-                <li>배송 관리</li>
+                <li>배송·매장 수령 관리</li>
               </ul>
               <div className="pcard-links">
                 <a
@@ -437,7 +437,7 @@ export default function Home() {
                 <img src="/insroadlogo.png" alt="INSROAD" />
               </div>
               <p className="foot-desc">
-                HR 솔루션, AI 콘텐츠 제작 서비스, 실시간 번역 채팅, 계절근로자 관리, 공동구매 유통 마켓을 개발하는 소프트웨어 기업.
+                HR 솔루션, AI 콘텐츠 제작 서비스, 실시간 번역 채팅, 계절근로자 관리, 매장 소비자 공동구매 프로그램을 개발하는 소프트웨어 기업.
               </p>
             </div>
             <div className="foot-legal">
